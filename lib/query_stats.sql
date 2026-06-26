@@ -1,0 +1,1 @@
+CALL frSelectScoreDashboardAndGAStats({{ StartDate }}, {{ EndDate }});

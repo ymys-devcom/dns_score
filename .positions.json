@@ -1,0 +1,204 @@
+{
+  "button3": {
+    "rowGroup": "footer",
+    "subcontainer": "modalTasks",
+    "col": 6,
+    "height": 1
+  },
+  "buttonCreate": {
+    "rowGroup": "footer",
+    "subcontainer": "modalTasks",
+    "col": 3,
+    "height": 1
+  },
+  "buttonGroup1": {
+    "type": "stack",
+    "container": "group1",
+    "subcontainer": "52672",
+    "row": 21.8,
+    "col": 9,
+    "height": 0.8,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "auto",
+        "width": 254,
+        "height": 40
+      }
+    }
+  },
+  "checkboxGroup1": {
+    "subcontainer": "modalTasks",
+    "height": 2.4,
+    "width": 12
+  },
+  "chkShowBreakdown": {
+    "type": "stack",
+    "container": "container3",
+    "subcontainer": "9da2e",
+    "row": 0.2,
+    "col": 8,
+    "height": 0.6,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "auto",
+        "width": 17,
+        "height": 24
+      }
+    }
+  },
+  "container3": {
+    "type": "stack",
+    "container": "container4",
+    "subcontainer": "52672",
+    "row": 5.4,
+    "height": 0.2,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 1,
+        "widthType": "fill",
+        "width": 1519,
+        "height": 88
+      }
+    }
+  },
+  "container4": {
+    "row": 1,
+    "height": 1,
+    "width": 12
+  },
+  "containerTitle3": {
+    "type": "stack",
+    "container": "group1",
+    "subcontainer": "52672",
+    "height": 1,
+    "width": 10,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 1277,
+        "height": 40
+      }
+    }
+  },
+  "containerTitle4": {
+    "container": "container4",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "dateRange": {
+    "type": "stack",
+    "container": "container3",
+    "subcontainer": "9da2e",
+    "col": 10,
+    "height": 1,
+    "width": 2,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "auto",
+        "width": 17,
+        "height": 40
+      }
+    }
+  },
+  "group1": {
+    "type": "stack",
+    "container": "container4",
+    "subcontainer": "52672",
+    "height": 3.8,
+    "width": 8,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 1517,
+        "height": 912
+      }
+    }
+  },
+  "iconTextQueries": {
+    "container": "statsContainer",
+    "rowGroup": "header",
+    "height": 0.6,
+    "width": 12
+  },
+  "mainmenu1": {
+    "height": 0.4,
+    "width": 12
+  },
+  "modalCloseButton1": {
+    "rowGroup": "header",
+    "subcontainer": "modalTasks",
+    "col": 9,
+    "height": 1
+  },
+  "modalTitle1": {
+    "rowGroup": "header",
+    "subcontainer": "modalTasks",
+    "height": 0.6,
+    "width": 9
+  },
+  "quickSearch": {
+    "type": "stack",
+    "container": "container3",
+    "subcontainer": "9da2e",
+    "row": 0,
+    "height": 0.2,
+    "width": 5,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fill",
+        "width": 42,
+        "height": 40
+      }
+    }
+  },
+  "scoreTable": {
+    "type": "stack",
+    "container": "container4",
+    "subcontainer": "52672",
+    "row": 4.4,
+    "col": 5,
+    "height": 1,
+    "width": 1,
+    "stackPosition": {
+      "object": {
+        "ordinal": 2,
+        "widthType": "fill",
+        "width": 1518,
+        "height": 872
+      }
+    }
+  },
+  "spacer1": {
+    "row": 0.4,
+    "height": 0.6,
+    "width": 12
+  },
+  "statsContainer": {
+    "container": "scoreTable",
+    "height": 1,
+    "width": 12,
+    "stackPosition": {
+      "object": {
+        "ordinal": 0,
+        "widthType": "fixed",
+        "width": 0,
+        "height": 0
+      }
+    }
+  },
+  "tableQueries": {
+    "container": "statsContainer",
+    "subcontainer": "4de93",
+    "height": 1,
+    "width": 12
+  }
+}
